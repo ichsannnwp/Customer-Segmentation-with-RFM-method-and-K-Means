@@ -25,10 +25,10 @@ Melalui analisis terhadap **138.116 transaksi log e-commerce** (rentang 2021–2
 
 | No | Nama Lengkap | NIM | Peran & Kontribusi Utama |
 | :---: | :--- | :---: | :--- |
-| 1 | **Albertus Bagus Dwi Y. A.** | *[Isi NIM]* | Business Understanding, Data Understanding, dan Perumusan Tujuan SMART |
-| 2 | *[Nama Anggota 2]* | *[Isi NIM]* | Exploratory Data Analysis (EDA) dan Visualisasi Statistik |
-| 3 | *[Nama Anggota 3]* | *[Isi NIM]* | Data Cleaning, Preprocessing, Log-Transform, dan Rekayasa Fitur RFM |
-| 4 | *[Nama Anggota 4]* | *[Isi NIM]* | Pemodelan K-Means & Komparasi Model, Evaluasi Metrik, dan Konklusi Strategi CRM |
+| 1 | *Muhammad Wafa Akmal* | *123240113* | Business Understanding, Data Understanding, dan Perumusan Tujuan SMART |
+| 2 | *Albertus Bagus Dwi Y. A.* | *123240112* | Exploratory Data Analysis (EDA) dan Visualisasi Statistik |
+| 3 | *Kevin Prasetya* | *123240231* | Data Cleaning, Preprocessing, Log-Transform, dan Rekayasa Fitur RFM |
+| 4 | *Ichsan Wahyu Priambudi* | *123240112* | Pemodelan K-Means & Komparasi Model, Evaluasi Metrik, dan Konklusi Strategi CRM |
 
 *Dosen Pengampu:* **Dhimas Arief Dharmawan**  
 *Program Studi Informatika, UPN "Veteran" Yogyakarta*
